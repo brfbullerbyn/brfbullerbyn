@@ -2,10 +2,16 @@
   "name": "brfbullerbyn",
   "private": true,
   "scripts": {
+    "build": "node scripts/build.mjs",
     "dev": "wrangler dev",
-    "deploy": "wrangler deploy"
+    "test": "node --test",
+    "check": "npm run build && npm test && node scripts/check.mjs",
+    "deploy": "wrangler deploy",
+    "migrate": "node scripts/migrate.mjs"
   },
   "devDependencies": {
+    "linkedom": "^0.18.15",
     "wrangler": "^4.171.0"
-  }
+  },
+  "type": "module"
 }

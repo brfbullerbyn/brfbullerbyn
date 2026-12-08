@@ -1,0 +1,200 @@
+[
+  {
+    "path": "/dokument",
+    "title": "Dokument & protokoll",
+    "html": "",
+    "text": "",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/dokument",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/kontakt",
+    "title": "Kontakt",
+    "html": "",
+    "text": "",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/kontakt",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/sok",
+    "title": "Sök på webbplatsen",
+    "html": "",
+    "text": "",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/sok",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/navigation-regler-och-rad",
+    "title": "För boende",
+    "html": "",
+    "text": "",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/navigation-regler-och-rad",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/navigation-om-foreningen",
+    "title": "Om föreningen",
+    "html": "",
+    "text": "",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/navigation-om-foreningen"
+  },
+  {
+    "path": "/nyheter",
+    "title": "Nyheter",
+    "html": "<p>Föreningens nyheter kommuniceras via e-post till Brf Bullerbyns medlemmar.</p><h2>Nyhetskommunikation</h2><p class=\"muted\">6 mars 2024</p><p>Nyheter kommuniceras via mejl till medlemmarna. Kontakta <a href=\"/kontakt\">styrelsen</a> om du saknar utskicken.</p>",
+    "text": " Föreningens nyheter kommuniceras via e-post till Brf Bullerbyns medlemmar.  Nyhetskommunikation  6 mars 2024  Nyheter kommuniceras via mejl till medlemmarna. Kontakta  styrelsen  om du saknar utskicken. ",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/nyheter"
+  },
+  {
+    "path": "/nyheter/nyhetskommunikation",
+    "title": "Nyhetskommunikation",
+    "html": "<p class=\"muted\">6 mars 2024</p><p>Nyheter kommuniceras via mejl till Brf Bullerbyns medlemmar.</p>",
+    "text": " 6 mars 2024  Nyheter kommuniceras via mejl till Brf Bullerbyns medlemmar. ",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/nyheter/nyhetskommunikation",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/om-foreningen/arsstammor",
+    "title": "Årsstämmor",
+    "html": "<p>Protokoll från stämmor finner medlemmar i SBC Hemma.</p>",
+    "text": " Protokoll från stämmor finner medlemmar i SBC Hemma. ",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/om-foreningen/arsstammor",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/om-foreningen/arsredovisningar",
+    "title": "Årsredovisningar",
+    "html": "<p>Här finns föreningens årsredovisningar från 2020 och framåt.</p>",
+    "text": " Här finns föreningens årsredovisningar från 2020 och framåt. ",
+    "documents": [
+      {
+        "title": "Årsredovisning 2020",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/92800e9c589d78ce194a9179c55d67c7/1412_AR_2020.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Årsredovisning 2021",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/23ce947bb52e8ec3e59b17a825b174a6/2021_AR_Signerad.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Årsredovisning 2022",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/092ead1201a72b5c47e23c28e23aa8fc/2022_ARRB_Signerad.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Årsredovisning 2023",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/2024/54075912c3e3676a6fac0718060d4c51/2023_arrb_signerad.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Årsredovisning 2024",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/2025/055eb0a87cdcdd64dac9138c85e29239/arsredovisning_2024_0.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Årsredovisning 2025",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/2026/493b0eeaba65d19ecc05e2f943a49d76/brf_bullerbyn_1_i_bara_769636-3394_-_arsredovisning_2025-12-31.pades_.pdf",
+        "type": "PDF"
+      }
+    ],
+    "source": "https://bullerbyn1.bostadsratterna.se/om-foreningen/arsredovisningar",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/bostadsomradet",
+    "title": "Bostadsområdet",
+    "html": "<h2>Nära naturen i Bara backar</h2><p>Bara ligger naturskönt nära Torup, med golfbana och grönområden inpå knuten och ett bra utbud av service och kommunikationer. Läs mer hos <a href=\"https://www.svedala.se/bo/?c=1\">Svedala kommun</a> och <a href=\"http://barabackar.se/\">Bara backar</a>.</p><h2>Våra hus</h2><p>Brf Bullerbyn består av 17 par- och radhus på 107 respektive 120 kvm. Sedan inflyttningen våren 2020 har båda husmodellerna färdig trädgård, förråd, uteplats och tillgång till parkering.</p><p>Området är lummigt och varierat, med fokus på rummet mellan husen och en inbjudande kvartersatmosfär. Många boende är barnfamiljer med barn i skol- och förskoleålder.</p><p><a href=\"https://www.youtube.com/watch?v=8dRhmpqoHMQ\">Se grannens drönarfilm över området på YouTube</a></p><h2>Våra grönområden</h2><p>Föreningen anlitar extern hjälp för bevattning, gräsklippning, ogräsborttagning och trimning av häckar vid behov för att hålla våra gemensamma grönytor och rabatter fina.</p><h2>I närområdet</h2><ul><li>Mat och service: ICA Nära Bara och pizzeria.</li><li>Sport: gym både inne och ute, fotbolls- och tennisplan samt Bara badet.</li><li>Kultur: Bara bibliotek.</li><li>Skolor och förskolor: se <a href=\"https://www.svedala.se/\">Svedala kommuns information</a> om förskola, grundskola, mellanstadium och högstadium.</li><li>Hälsa: tandläkare, vårdcentral, BVC och frisör i Bara centrum.</li><li>Familj: flera lekplatser i närområdet. På den tidigare hemsidan anges även en planerad temalekplats vid sjön.</li><li>Kommunikationer: busshållplats för regionaltrafik. Planera resan hos <a href=\"https://www.skanetrafiken.se/\">Skånetrafiken</a>.</li></ul>",
+    "text": " Nära naturen i Bara backar  Bara ligger naturskönt nära Torup, med golfbana och grönområden inpå knuten och ett bra utbud av service och kommunikationer. Läs mer hos  Svedala kommun  och  Bara backar .  Våra hus  Brf Bullerbyn består av 17 par- och radhus på 107 respektive 120 kvm. Sedan inflyttningen våren 2020 har båda husmodellerna färdig trädgård, förråd, uteplats och tillgång till parkering.  Området är lummigt och varierat, med fokus på rummet mellan husen och en inbjudande kvartersatmosfär. Många boende är barnfamiljer med barn i skol- och förskoleålder.   Se grannens drönarfilm över området på YouTube   Våra grönområden  Föreningen anlitar extern hjälp för bevattning, gräsklippning, ogräsborttagning och trimning av häckar vid behov för att hålla våra gemensamma grönytor och rabatter fina.  I närområdet   Mat och service: ICA Nära Bara och pizzeria.  Sport: gym både inne och ute, fotbolls- och tennisplan samt Bara badet.  Kultur: Bara bibliotek.  Skolor och förskolor: se  Svedala kommuns information  om förskola, grundskola, mellanstadium och högstadium.  Hälsa: tandläkare, vårdcentral, BVC och frisör i Bara centrum.  Familj: flera lekplatser i närområdet. På den tidigare hemsidan anges även en planerad temalekplats vid sjön.  Kommunikationer: busshållplats för regionaltrafik. Planera resan hos  Skånetrafiken .  ",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/bostadsomradet",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/regler-och-rad/avfallshantering",
+    "title": "Avfallshantering",
+    "html": "<h2>Sortera i vårt sophus</h2><ul><li>Matavfall: ett kärl. Använd väl förslutna bruna papperspåsar som finns i sophuset och fylls på vid behov.</li><li>Restavfall: två kärl för hushållsavfall.</li><li>Glas: ett kärl för färgat och ett för ofärgat glas.</li><li>Papp och kartong: vik alltid ihop förpackningarna.</li><li>Tidningar och reklam.</li><li>Mjuk och hård plast.</li><li>Metallförpackningar.</li></ul><p>Glödlampor och batterier lämnas inte i sophuset. Övrigt avfall lämnas på kommunens anvisade platser. Läs mer hos <a href=\"https://www.sysav.se/Privat/Atervinningscentraler/svedala/\">Sysav – Svedala återvinningscentral</a>.</p><h2>Tömning av kärlen</h2><ul><li>Mat- och restavfall: måndagar och torsdagar.</li><li>Papper, plast, metall, tidningar och glas: fredagar.</li></ul><p>Kontakta styrelsen om ett kärl är trasigt eller defekt så tar vi det vidare med leverantören.</p><h2>Hjälp till att hålla rent</h2><p>Vi har haft problem med råttor och möss i området. Därför är det särskilt viktigt att alla hjälps åt:</p><ul><li>Förslut påsar med hushållssopor och matavfall väl.</li><li>Vik ihop kartonger. Är kärlet fullt, invänta tömning eller använd avsedda kartongkärl i Bara.</li><li>Ställ inget avfall på golvet.</li><li>Håll dörren till sophuset och kärlens lock stängda.</li><li>Lämna trädgårdsavfall på kommunens avsedda platser.</li><li>Använd sopborsten och skyffeln om något skräpar och släng skräpet i rätt kärl.</li></ul>",
+    "text": " Sortera i vårt sophus   Matavfall: ett kärl. Använd väl förslutna bruna papperspåsar som finns i sophuset och fylls på vid behov.  Restavfall: två kärl för hushållsavfall.  Glas: ett kärl för färgat och ett för ofärgat glas.  Papp och kartong: vik alltid ihop förpackningarna.  Tidningar och reklam.  Mjuk och hård plast.  Metallförpackningar.   Glödlampor och batterier lämnas inte i sophuset. Övrigt avfall lämnas på kommunens anvisade platser. Läs mer hos  Sysav – Svedala återvinningscentral .  Tömning av kärlen   Mat- och restavfall: måndagar och torsdagar.  Papper, plast, metall, tidningar och glas: fredagar.   Kontakta styrelsen om ett kärl är trasigt eller defekt så tar vi det vidare med leverantören.  Hjälp till att hålla rent  Vi har haft problem med råttor och möss i området. Därför är det särskilt viktigt att alla hjälps åt:   Förslut påsar med hushållssopor och matavfall väl.  Vik ihop kartonger. Är kärlet fullt, invänta tömning eller använd avsedda kartongkärl i Bara.  Ställ inget avfall på golvet.  Håll dörren till sophuset och kärlens lock stängda.  Lämna trädgårdsavfall på kommunens avsedda platser.  Använd sopborsten och skyffeln om något skräpar och släng skräpet i rätt kärl.  ",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/regler-och-rad/avfallshantering",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/regler-och-rad/bygga-och-renovera",
+    "title": "Bygga och renovera",
+    "html": "<p>En tomt ska hållas i vårdat skick och skötas så att risken för olycksfall begränsas och betydande olägenheter för omgivningen och för trafiken inte uppkommer (plan- och bygglagen 8 kap. 15 §).</p><div class=\"notice compact\"><strong>Ansök innan du bygger</strong><p>Alla till- och ombyggnader ska skriftligen lämnas till styrelsen på blanketten ”Ansökan av om och tillbyggnad”, tillsammans med en ritning över den planerade förändringen.</p></div><h2>Styrelsens beslutsförfarande</h2><p>Styrelsen träffas en gång i månaden, oftast mellan den 20 och 25. Beslut tas på styrelsemötet, så räkna med att handläggningen kan ta tid beroende på när ansökan kommer in.</p><h2>Staket</h2><p>Staket byggs av tryckimpregnerad furu, i samma kulör och utformning som vindskyddet. Handledare/överliggare ska vara tryckimpregnerad regel 45 × 170 mm. Maxhöjd är 120 cm från lägsta marknivå, med en grind på framsidan och minst 30 procent genomsynlighet. Marknivån kan variera mellan tomterna. Beakta sikttriangeln.</p><h2>Trädäck</h2><p>Trädäck byggs i tryckimpregnerad furu och i samma storlek som originalet, korrekt monterade och enligt kommunens regler om bygglov och utbyggnad. Kontakta styrelsen vid frågor.</p><h2>Markis</h2><p>Beställ en konstruktionsritning från OBOS så att markisen fästs i rätt bärande punkter. Tillåtna färger är grått och svart, oavsett fasadkulör. Markisen ska förankras väl och monteras fackmannamässigt. Styrelsen rekommenderar, beroende på leverantör, en maxlängd på 4–5 meter över trädäck.</p><h2>Pergola</h2><p>Ta hänsyn till grannens tomt. Konstruktionen får inte skymma grannens solljus. Rekommenderad storlek är cirka 3 × 3 meter och maxhöjd cirka 2,4–2,6 meter. Färdiga moduler ska vara svarta; alternativt kan pergolan byggas i tryckimpregnerad furu. Bärlina som fästs i fasaden ska monteras fackmannamässigt.</p><h2>Vindskydd i glas</h2><p>Befintliga glasvindskydd hos medlemmar ska användas som mall. Tillåtna nyanser är klarglas eller rökigt glas i grå ton.</p><h2>Förändring inom bostadsrätten</h2><p>Styrelsens tillstånd krävs när ledningar för vatten, el eller avlopp flyttas, bärande konstruktion rivs eller annan väsentlig förändring görs. Arbetet ska utföras av fackman. Kvitto ska kunna visas vid försäljning. Kontakta styrelsen om du är osäker.</p><h2>Blanketter</h2><p>Blanketterna ”Till och ombyggnad” och ”Häck och höjdregler” finns på <a href=\"https://bullerbyn1.bostadsratterna.se/regler-och-rad/bygga-och-renovera\">föreningens tidigare sida</a>. Kontakta styrelsen om du behöver dem medan dokumenten flyttas.</p>",
+    "text": " En tomt ska hållas i vårdat skick och skötas så att risken för olycksfall begränsas och betydande olägenheter för omgivningen och för trafiken inte uppkommer (plan- och bygglagen 8 kap. 15 §).   Ansök innan du bygger  Alla till- och ombyggnader ska skriftligen lämnas till styrelsen på blanketten ”Ansökan av om och tillbyggnad”, tillsammans med en ritning över den planerade förändringen.   Styrelsens beslutsförfarande  Styrelsen träffas en gång i månaden, oftast mellan den 20 och 25. Beslut tas på styrelsemötet, så räkna med att handläggningen kan ta tid beroende på när ansökan kommer in.  Staket  Staket byggs av tryckimpregnerad furu, i samma kulör och utformning som vindskyddet. Handledare/överliggare ska vara tryckimpregnerad regel 45 × 170 mm. Maxhöjd är 120 cm från lägsta marknivå, med en grind på framsidan och minst 30 procent genomsynlighet. Marknivån kan variera mellan tomterna. Beakta sikttriangeln.  Trädäck  Trädäck byggs i tryckimpregnerad furu och i samma storlek som originalet, korrekt monterade och enligt kommunens regler om bygglov och utbyggnad. Kontakta styrelsen vid frågor.  Markis  Beställ en konstruktionsritning från OBOS så att markisen fästs i rätt bärande punkter. Tillåtna färger är grått och svart, oavsett fasadkulör. Markisen ska förankras väl och monteras fackmannamässigt. Styrelsen rekommenderar, beroende på leverantör, en maxlängd på 4–5 meter över trädäck.  Pergola  Ta hänsyn till grannens tomt. Konstruktionen får inte skymma grannens solljus. Rekommenderad storlek är cirka 3 × 3 meter och maxhöjd cirka 2,4–2,6 meter. Färdiga moduler ska vara svarta; alternativt kan pergolan byggas i tryckimpregnerad furu. Bärlina som fästs i fasaden ska monteras fackmannamässigt.  Vindskydd i glas  Befintliga glasvindskydd hos medlemmar ska användas som mall. Tillåtna nyanser är klarglas eller rökigt glas i grå ton.  Förändring inom bostadsrätten  Styrelsens tillstånd krävs när ledningar för vatten, el eller avlopp flyttas, bärande konstruktion rivs eller annan väsentlig förändring görs. Arbetet ska utföras av fackman. Kvitto ska kunna visas vid försäljning. Kontakta styrelsen om du är osäker.  Blanketter  Blanketterna ”Till och ombyggnad” och ”Häck och höjdregler” finns på  föreningens tidigare sida . Kontakta styrelsen om du behöver dem medan dokumenten flyttas. ",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/regler-och-rad/bygga-och-renovera",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/regler-och-rad/trivselregler",
+    "title": "Trivselregler",
+    "html": "<h2>För samtligas trevnad</h2><ol><li><strong>Allmän aktsamhet.</strong> Vårda föreningens egendom. Underhåll och reparationer betalas gemensamt. Kontakta i första hand styrelsen om en akut skada inträffar i gemensamma utrymmen.</li><li><strong>Gemensamma kostnader.</strong> Var sparsam med el i gemensamma utrymmen. Håll inte sophusets dörr öppen längre än nödvändigt och stäng ordentligt så att Yale-låsets batterier inte tar slut i förtid.</li><li><strong>Altaner och trädgårdar.</strong> Använd dem inte som permanent förvaring för saker som inte hör till normal utomhusmöblering.</li><li><strong>Matning av fåglar.</strong> Är inte tillåten, eftersom matrester kan locka råttor och andra skadedjur.</li><li><strong>Gemensamma grönytor.</strong> Föräldrar ansvarar för att leksaker och cyklar samlas ihop efter dagens slut. Alla hjälps åt att vårda ytorna och plocka upp skräp.</li><li><strong>Parabolantenn.</strong> Parabol eller annan utomhusantenn får inte sättas på husets fasad.</li><li><strong>Husdjur.</strong> Se till att djuren inte stör, förorenar eller rastas i planteringar eller på barnens lekytor. Plocka upp spillning.</li><li><strong>Störningar.</strong> Visa hänsyn i bostaden och på grönytor, parkeringar och i sophuset. Detta gäller dygnet runt, särskilt vardagar kl. 22–07. Informera gärna grannarna i god tid inför en fest som kan störa.</li><li><strong>Andrahandsuthyrning.</strong> Kräver styrelsens samtycke. Läs mer om <a href=\"/regler-och-rad/uthyrning-i-andrahand\">andrahandsuthyrning</a>.</li><li><strong>Lägenhetsunderhåll.</strong> Bostadsrättshavaren ansvarar för lägenhetens underhåll enligt bland annat §§ 28 och 29 i stadgarna. Se ”Ansvar för underhållet i bostadsrättsföreningen” under <a href=\"/regler-och-rad/nyttiga-dokument\">Nyttiga dokument</a>.</li><li><strong>Om du tänker flytta.</strong> Kontakta styrelsen om rutinerna för överlåtelse. Köparen ska godkännas som medlem före inflyttning. Ett exemplar av överlåtelseavtalet ska lämnas tillsammans med medlemsansökan.</li></ol><h2>Förebygg skadedjur</h2><p>Vi har tidigare haft problem med råttor och möss. Följ rekommendationerna från Anticimex:</p><ul><li>Släng avfall i väl förslutna påsar.</li><li>Förvara inte djurfoder, fågelmat, gräsfrön eller annat ätbart i förråden.</li><li>Mata inte fåglar utomhus.</li><li>Håll förvaring mot fasaden till ett minimum.</li><li>Håll rent på terrassen och utomhus efter grillkvällar.</li></ul>",
+    "text": " För samtligas trevnad    Allmän aktsamhet.  Vårda föreningens egendom. Underhåll och reparationer betalas gemensamt. Kontakta i första hand styrelsen om en akut skada inträffar i gemensamma utrymmen.   Gemensamma kostnader.  Var sparsam med el i gemensamma utrymmen. Håll inte sophusets dörr öppen längre än nödvändigt och stäng ordentligt så att Yale-låsets batterier inte tar slut i förtid.   Altaner och trädgårdar.  Använd dem inte som permanent förvaring för saker som inte hör till normal utomhusmöblering.   Matning av fåglar.  Är inte tillåten, eftersom matrester kan locka råttor och andra skadedjur.   Gemensamma grönytor.  Föräldrar ansvarar för att leksaker och cyklar samlas ihop efter dagens slut. Alla hjälps åt att vårda ytorna och plocka upp skräp.   Parabolantenn.  Parabol eller annan utomhusantenn får inte sättas på husets fasad.   Husdjur.  Se till att djuren inte stör, förorenar eller rastas i planteringar eller på barnens lekytor. Plocka upp spillning.   Störningar.  Visa hänsyn i bostaden och på grönytor, parkeringar och i sophuset. Detta gäller dygnet runt, särskilt vardagar kl. 22–07. Informera gärna grannarna i god tid inför en fest som kan störa.   Andrahandsuthyrning.  Kräver styrelsens samtycke. Läs mer om  andrahandsuthyrning .   Lägenhetsunderhåll.  Bostadsrättshavaren ansvarar för lägenhetens underhåll enligt bland annat §§ 28 och 29 i stadgarna. Se ”Ansvar för underhållet i bostadsrättsföreningen” under  Nyttiga dokument .   Om du tänker flytta.  Kontakta styrelsen om rutinerna för överlåtelse. Köparen ska godkännas som medlem före inflyttning. Ett exemplar av överlåtelseavtalet ska lämnas tillsammans med medlemsansökan.   Förebygg skadedjur  Vi har tidigare haft problem med råttor och möss. Följ rekommendationerna från Anticimex:   Släng avfall i väl förslutna påsar.  Förvara inte djurfoder, fågelmat, gräsfrön eller annat ätbart i förråden.  Mata inte fåglar utomhus.  Håll förvaring mot fasaden till ett minimum.  Håll rent på terrassen och utomhus efter grillkvällar.  ",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/regler-och-rad/trivselregler",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/regler-och-rad/underhallsinformation",
+    "title": "Underhållsinformation",
+    "html": "<p>Hjälp till att hålla boendemiljön säker, funktionell och trivsam. Här finns föreningens underhållsinstruktioner.</p><h2>Filter i NIBE F730</h2><p>Kontrollera och byt filter regelbundet efter behov, och ha gärna extra filter hemma. Filter köps från NIBE. På den tidigare sidan finns även instruktionsfilmer för NIBE F750.</p><h2>Ventiler</h2><p>Tilluftsdonen ska alltid vara öppna och får inte täppas igen. Blockering kan leda till fukt och mögel. Öppna ventiler hjälper värmepumpen att arbeta bättre och kan minska elförbrukningen. Höj vid behov inomhustemperaturen i stället för att strypa ventilationen. Rengör ventiler vid behov.</p><h2>Sotning av kamin</h2><p>Följ kaminens skötselanvisningar. Frågor om sotning hänvisas till Skorstensfejarna i Svedala. <a href=\"https://bullerbyn1.bostadsratterna.se/regler-och-rad/underhallsinformation\">Se skötselanvisningarna och instruktionsfilmerna på den tidigare sidan</a>.</p><h2>Vinden</h2><p>Placera inte föremål ovanpå isoleringen på vinden.</p><h2>Hängrännor, lås, fönster och dörrar</h2><p>Rensa hängrännorna från löv och skräp regelbundet. Olja lås, fönster och dörrar för längre livslängd.</p><h2>Vattenutkastare</h2><p>Låt inte trädgårdsslangen sitta kvar under vintern eftersom det finns risk för sönderfrysning.</p><h2>Parkering på egen uppfart</h2><p>Variera parkerings- och inkörningsmönstret för att undvika att plattorna flyttar sig.</p><h2>USB-sticka</h2><p>Varje hushåll har en USB-sticka med mer information om underhåll och skötsel av bostaden.</p>",
+    "text": " Hjälp till att hålla boendemiljön säker, funktionell och trivsam. Här finns föreningens underhållsinstruktioner.  Filter i NIBE F730  Kontrollera och byt filter regelbundet efter behov, och ha gärna extra filter hemma. Filter köps från NIBE. På den tidigare sidan finns även instruktionsfilmer för NIBE F750.  Ventiler  Tilluftsdonen ska alltid vara öppna och får inte täppas igen. Blockering kan leda till fukt och mögel. Öppna ventiler hjälper värmepumpen att arbeta bättre och kan minska elförbrukningen. Höj vid behov inomhustemperaturen i stället för att strypa ventilationen. Rengör ventiler vid behov.  Sotning av kamin  Följ kaminens skötselanvisningar. Frågor om sotning hänvisas till Skorstensfejarna i Svedala.  Se skötselanvisningarna och instruktionsfilmerna på den tidigare sidan .  Vinden  Placera inte föremål ovanpå isoleringen på vinden.  Hängrännor, lås, fönster och dörrar  Rensa hängrännorna från löv och skräp regelbundet. Olja lås, fönster och dörrar för längre livslängd.  Vattenutkastare  Låt inte trädgårdsslangen sitta kvar under vintern eftersom det finns risk för sönderfrysning.  Parkering på egen uppfart  Variera parkerings- och inkörningsmönstret för att undvika att plattorna flyttar sig.  USB-sticka  Varje hushåll har en USB-sticka med mer information om underhåll och skötsel av bostaden. ",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/regler-och-rad/underhallsinformation",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/regler-och-rad/uthyrning-i-andrahand",
+    "title": "Uthyrning i andra hand",
+    "html": "<p>Upplåtelse i andra hand kräver styrelsens samtycke. Kontakta styrelsen skriftligen och i god tid före den planerade inflyttningen.</p><p>Enligt föreningens information ska styrelsen även godkänna andrahandshyresgästen och en sedvanlig kreditupplysning tas. Ansökan görs på föreningens blankett. Du som bostadsrättshavare ansvarar för att avgiften och andra betalningar kommer in i tid. Avgiften får enbart tas ut som månadsavgift.</p><p><a href=\"https://bullerbyn1.bostadsratterna.se/regler-och-rad/uthyrning-i-andrahand\">Hämta blanketten för andrahandsansökan på den tidigare hemsidan</a>, eller kontakta styrelsen.</p><p><a href=\"https://www.domstol.se/amnen/hyra-bostadsratt-och-arrende/bostadsratt/\">Läs mer hos Sveriges Domstolar</a>.</p>",
+    "text": " Upplåtelse i andra hand kräver styrelsens samtycke. Kontakta styrelsen skriftligen och i god tid före den planerade inflyttningen.  Enligt föreningens information ska styrelsen även godkänna andrahandshyresgästen och en sedvanlig kreditupplysning tas. Ansökan görs på föreningens blankett. Du som bostadsrättshavare ansvarar för att avgiften och andra betalningar kommer in i tid. Avgiften får enbart tas ut som månadsavgift.   Hämta blanketten för andrahandsansökan på den tidigare hemsidan , eller kontakta styrelsen.   Läs mer hos Sveriges Domstolar . ",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/regler-och-rad/uthyrning-i-andrahand",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/regler-och-rad/nyttiga-dokument",
+    "title": "Nyttiga dokument",
+    "html": "<p>Här samlas dokument om skötsel, underhåll och ekonomisk förvaltning. Fler dokument finns på <a href=\"https://bullerbyn1.bostadsratterna.se/regler-och-rad/nyttiga-dokument\">föreningens tidigare hemsida</a> medan dokumentflytten slutförs.</p>",
+    "text": " Här samlas dokument om skötsel, underhåll och ekonomisk förvaltning. Fler dokument finns på  föreningens tidigare hemsida  medan dokumentflytten slutförs. ",
+    "documents": [
+      {
+        "title": "Ansvar för underhållet i bostadsrättsföreningen",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/b3d86d1e4d59b47fa092affaca6647e6/6.0_Ansvar_for_underhall.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Skötsel och underhåll – invändiga ytor",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/9dc495416c02d91c68abef1f533d9ff5/4.0_Skotsel_och_underhall_av_byggnad_-_invandiga_ytor.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "SBC – ekonomisk förvaltare",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/91646bd92d1346394f9b11541bb420cd/9.0_SBC_Ekonomisk_forvaltare.pdf",
+        "type": "PDF"
+      }
+    ],
+    "source": "https://bullerbyn1.bostadsratterna.se/regler-och-rad/nyttiga-dokument",
+    "fallbackOnly": true
+  },
+  {
+    "path": "/regler-och-rad/laddning-av-elbil",
+    "title": "Laddning av elbil",
+    "html": "<div class=\"notice compact\"><strong>Informationen flyttas hit</strong><p>Föreningens regler för laddning finns på <a href=\"https://bullerbyn1.bostadsratterna.se/regler-och-rad/laddning-av-elbil\">den tidigare hemsidan</a>. Kontakta styrelsen om sidan inte går att nå eller om du har frågor om laddning.</p></div>",
+    "text": "  Informationen flyttas hit  Föreningens regler för laddning finns på  den tidigare hemsidan . Kontakta styrelsen om sidan inte går att nå eller om du har frågor om laddning.  ",
+    "documents": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/regler-och-rad/laddning-av-elbil",
+    "fallbackOnly": true
+  }
+]
