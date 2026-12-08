@@ -1,0 +1,173 @@
+[
+  {
+    "path": "/felanmalan",
+    "title": "Felanmälan",
+    "html": "<div><p>Om felet omfattas av förlängd garanti från Nibe, Bosch eller Elitfönster ska det också rapporteras direkt till dem. Oavsett felets karaktär bör du alltid informera styrelsen om det via e-post: <a href=\"mailto:brfbullerbyn@gmail.com\">brfbullerbyn@gmail.com</a>. Alla övriga felanmälningar som inte omfattas av någon garanti bör skickas direkt till styrelsen via samma e-postadress.</p><h3><strong>5-års Besiktning 2025</strong></h3><p>Under 2025 genomfördes 5-årsbesiktningen som syftar till att identifiera och åtgärda eventuella konstruktions- eller materialfel som kan ha uppstått under de första fem åren efter byggnationen. Exempel på sådana fel kan vara sprickor i fundamentet, vattenläckor eller fel på taket. Bostadsrättsföreningen ansvarar generellt för yttre underhåll av radhusen, vilket inkluderar:</p><ul><li>Tak och fasad</li><li>Fönster och yttre dörrar</li><li>Gemensamma rör och ledningar</li><li>Grund och fundament</li></ul><h3>Garantier </h3><p>För garanti information gällande era vitvaror, frånluftvärmepump samt fönster, läs gärna vidare i nedanstående dokument om vad som gäller och vart ni vänder er vid eventuella fel. </p></div>",
+    "text": "Om felet omfattas av förlängd garanti från Nibe, Bosch eller Elitfönster ska det också rapporteras direkt till dem. Oavsett felets karaktär bör du alltid informera styrelsen om det via e-post: brfbullerbyn@gmail.com . Alla övriga felanmälningar som inte omfattas av någon garanti bör skickas direkt till styrelsen via samma e-postadress. 5-års Besiktning 2025 Under 2025 genomfördes 5-årsbesiktningen som syftar till att identifiera och åtgärda eventuella konstruktions- eller materialfel som kan ha uppstått under de första fem åren efter byggnationen. Exempel på sådana fel kan vara sprickor i fundamentet, vattenläckor eller fel på taket. Bostadsrättsföreningen ansvarar generellt för yttre underhåll av radhusen, vilket inkluderar: Tak och fasad Fönster och yttre dörrar Gemensamma rör och ledningar Grund och fundament Garantier För garanti information gällande era vitvaror, frånluftvärmepump samt fönster, läs gärna vidare i nedanstående dokument om vad som gäller och vart ni vänder er vid eventuella fel.",
+    "documents": [
+      {
+        "title": "Garanti Nibe",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/ef5a037a817570db364eb4ac01115267/12.1_Garanti_Nibe.pdf",
+        "source": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/ef5a037a817570db364eb4ac01115267/12.1_Garanti_Nibe.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Garanti Bosch",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/89f64db2a34135bfcc7d6dcf99fa6c46/12.0_Garanti_Bosch.pdf",
+        "source": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/89f64db2a34135bfcc7d6dcf99fa6c46/12.0_Garanti_Bosch.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Garanti Elitfönster",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/6fe917aaa2ae28b5fd59a10662f8f22a/12.2_Garanti_Elitfonster_0.pdf",
+        "source": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/6fe917aaa2ae28b5fd59a10662f8f22a/12.2_Garanti_Elitfonster_0.pdf",
+        "type": "PDF"
+      }
+    ],
+    "images": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/felanmalan"
+  },
+  {
+    "path": "/",
+    "title": "Hem",
+    "html": "<div><p>Välkommen till Brf Bullerbyns hemsida! </p>\n<p>Här samlar vi alla dokument och länkar som kan tänkas behövas som medlem i föreningen. Vi hoppas att hemsidan kommer att besökas flitigt av alla medlemmar och att den även tillför något nytt och bättre till vårt boende i föreningen. Hemsidan fungerar lika bra i datorn, mobilen eller läsplattan.</p>\n<p> </p>\n</div>",
+    "text": "Välkommen till Brf Bullerbyns hemsida! Här samlar vi alla dokument och länkar som kan tänkas behövas som medlem i föreningen. Vi hoppas att hemsidan kommer att besökas flitigt av alla medlemmar och att den även tillför något nytt och bättre till vårt boende i föreningen. Hemsidan fungerar lika bra i datorn, mobilen eller läsplattan.",
+    "documents": [],
+    "images": [
+      {
+        "url": "https://bullerbyn1.bostadsratterna.se/sites/default/files/styles/850x478_carousel_scale_crop_/public/bullerbyn1_bostadsratterna_se/1199419612f64c558e6f15060cea4e26/bullerbyn.jpg?itok=75WVny4z",
+        "alt": "Brf Bullerbyn"
+      }
+    ],
+    "source": "https://bullerbyn1.bostadsratterna.se/"
+  },
+  {
+    "path": "/navigation-om-foreningen",
+    "title": "Navigation Om föreningen",
+    "html": "<div><p>För vidare navigation om föreningen. Använd navigationsfältet ovan alternativt länkarna nedan. </p>\n<p><a href=\"/om-foreningen/energideklaration\">Energideklaration</a><br/>\n<a href=\"/om-foreningen/forsakring-och-skadedjur\">Försäkring och skadedjur</a><br/>\n<a href=\"/om-foreningen/integritetspolicy\">Integritetspolicy</a><br/>\n<a href=\"/node/14\">Mäklarinformation</a><br/>\n<a href=\"/node/20\">Stadgar</a><br/>\n<a href=\"/node/10\">Styrelse</a><br/>\n<a href=\"/om-foreningen/arsredovisningar\">Årsredovisningar</a><br/>\n<a href=\"/node/22\">Årsstämmor</a></p>\n<p><br/>\n </p>\n</div>",
+    "text": "För vidare navigation om föreningen. Använd navigationsfältet ovan alternativt länkarna nedan. Energideklaration Försäkring och skadedjur Integritetspolicy Mäklarinformation Stadgar Styrelse Årsredovisningar Årsstämmor",
+    "documents": [],
+    "images": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/navigation-om-foreningen"
+  },
+  {
+    "path": "/nyheter",
+    "title": "Nyheter",
+    "html": "",
+    "text": "",
+    "documents": [],
+    "images": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/nyheter"
+  },
+  {
+    "path": "/om-foreningen/energideklaration",
+    "title": "Energideklaration",
+    "html": "",
+    "text": "",
+    "documents": [
+      {
+        "title": "Energideklaration Liljegatan 40-42-44  2021",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/2b9e2379454689c3e655b79d4164a0e7/Energideklaration_Liljegatan_40-42-44_2021.pdf",
+        "source": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/2b9e2379454689c3e655b79d4164a0e7/Energideklaration_Liljegatan_40-42-44_2021.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Energideklaration Liljegatan 46-48  2021",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/17a520332ff33494080fba45bb80a44a/Energideklaration_Liljegatan_46-48_2021.pdf",
+        "source": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/17a520332ff33494080fba45bb80a44a/Energideklaration_Liljegatan_46-48_2021.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Energideklaration Liljegatan 50-52  2021",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/8c61e4843be9d835f4cfc2f73b80086e/Energideklaration_Liljegatan_50-52_2021.pdf",
+        "source": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/8c61e4843be9d835f4cfc2f73b80086e/Energideklaration_Liljegatan_50-52_2021.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Energideklaration Näckrosgatan 25-27-29  2021",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/3bce9fd14daf91ac6b913afce2ce5a7b/Energideklaration_Nackrosgatan_25-27-29_2021.pdf",
+        "source": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/3bce9fd14daf91ac6b913afce2ce5a7b/Energideklaration_Nackrosgatan_25-27-29_2021.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Energideklaration Näckrosgatan 31-33  2021",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/6511ee664bfea88f31d2fd8120be7fc6/Energideklaration_Nackrosgatan_31-33_2021.pdf",
+        "source": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/6511ee664bfea88f31d2fd8120be7fc6/Energideklaration_Nackrosgatan_31-33_2021.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Energideklaration Näckrosgatan 35-37  2021",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/70e6e9cc1aefeebf9758da6424bb9b70/Energideklaration_Nackrosgatan_35-37_2021.pdf",
+        "source": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/70e6e9cc1aefeebf9758da6424bb9b70/Energideklaration_Nackrosgatan_35-37_2021.pdf",
+        "type": "PDF"
+      },
+      {
+        "title": "Energideklaration Näckrosgatan 39-41-43  2021",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/c023aa294749b9f5037119ad782596ad/Energideklaration_Nackrosgatan_39-41-43_2021.pdf",
+        "source": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/c023aa294749b9f5037119ad782596ad/Energideklaration_Nackrosgatan_39-41-43_2021.pdf",
+        "type": "PDF"
+      }
+    ],
+    "images": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/om-foreningen/energideklaration"
+  },
+  {
+    "path": "/om-foreningen/forsakring-och-skadedjur",
+    "title": "Försäkring och skadedjur",
+    "html": "<div><p><strong>Försäkringar</strong><br/>Egen hemförsäkring tecknas av varje bostadsrättsinnehavare själv i valfritt bolag.</p><p>Brf Bullerbyn 1 i Bara har en försäkring hos Bostadsrätterna med bostadsrättstillägg. Du som medlem i föreningen kan använda tillägget genom att själv kontakta Bostadsrätterna, du står själv för ev. självrisk. Försäkringsnummer: 51-10339, kundnummer: K1016285. Självrisk: 3 000 kr vid vattenskador och 2 000 kr vid övriga skador. Allrisk byggnad och värmepump ingår. Ni väljer givetvis hur ni utformar er egen hemförsäkring, men vi vill påminna om att detta tillägg finns tillgängligt via föreningen.</p><p><strong>Skadedjur</strong><br/>För skadedjurssanering samarbetar Dina Bostadsrätterna med <a href=\"https://www.anticimex.se/?msclkid=dd1a23c075961bca59864422c3871dca&amp;utm_source=bing&amp;utm_medium=cpc&amp;utm_campaign=%5BPB%5D%20%5BS%5D%20%5BB%5D%C2%A0Brand&amp;utm_term=anticimex&amp;utm_content=Anticimex\">Anticimex</a>. Under sommarhalvåret är det inte ovanligt med bin-, getingbon och andra skadedjur. Sanering av dessa omfattas av föreningens försäkring och är utan självrisk för våra medlemmar.</p></div>",
+    "text": "Försäkringar Egen hemförsäkring tecknas av varje bostadsrättsinnehavare själv i valfritt bolag. Brf Bullerbyn 1 i Bara har en försäkring hos Bostadsrätterna med bostadsrättstillägg. Du som medlem i föreningen kan använda tillägget genom att själv kontakta Bostadsrätterna, du står själv för ev. självrisk. Försäkringsnummer: 51-10339, kundnummer: K1016285. Självrisk: 3 000 kr vid vattenskador och 2 000 kr vid övriga skador. Allrisk byggnad och värmepump ingår. Ni väljer givetvis hur ni utformar er egen hemförsäkring, men vi vill påminna om att detta tillägg finns tillgängligt via föreningen. Skadedjur För skadedjurssanering samarbetar Dina Bostadsrätterna med Anticimex . Under sommarhalvåret är det inte ovanligt med bin-, getingbon och andra skadedjur. Sanering av dessa omfattas av föreningens försäkring och är utan självrisk för våra medlemmar.",
+    "documents": [],
+    "images": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/om-foreningen/forsakring-och-skadedjur"
+  },
+  {
+    "path": "/om-foreningen/integritetspolicy",
+    "title": "Integritetspolicy",
+    "html": "",
+    "text": "",
+    "documents": [
+      {
+        "title": "Integritetspolicy",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/35aaac6cb375baaafc8c3d0f8d8704e5/20230601_Integritetspolicy_1.0.pdf",
+        "source": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/35aaac6cb375baaafc8c3d0f8d8704e5/20230601_Integritetspolicy_1.0.pdf",
+        "type": "PDF"
+      }
+    ],
+    "images": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/om-foreningen/integritetspolicy"
+  },
+  {
+    "path": "/om-foreningen/maklarinformation",
+    "title": "Mäklarinformation",
+    "html": "<div><h3><strong>Allmän information</strong></h3><p>Ett modernt bostadsområde bestående av totalt 17 rad och parhus med gemensam grönyta samt sopsorteringshus.</p><h3><strong>Gatuadresser</strong></h3><p>Näckrosgatan 23363 Bara<br/>Liljegatan 23363 Bara</p><h3><strong>Fastighetsbeteckning</strong></h3><p>Skammarp 4:144</p><h3><strong>Avgiftshöjningar</strong></h3><p>Årsavgifterna ses årligen över i samband med budget och ränteförhandling.</p><h3>Vad ingår i avgiften</h3><p>I månadsavgiften ingår bostadsrättstillägg* och sophämtning.<br/><em>*Läs mer </em><a href=\"/om-foreningen/forsakring-och-skadedjur\"><em>HÄR</em></a></p><h3>Vattenavläsning</h3><p>Faktisk vattenförbrukning enligt individuell mätare debiteras kvartalsvis på månadsavin. Fasta vattenavgifter samt avläsningsavgift debiteras månadsvis.</p><h3><strong>Underhållsplan</strong></h3><p>Inga större underhåll är planerade de närmaste åren.</p><h3><strong>Besiktningar</strong></h3><p>5 -årsbesiktning planeras genomföras under 2025.</p><h3><strong>Årsredovisningar</strong></h3><p>Klicka på <a href=\"/om-foreningen/arsredovisningar\">Årsredovisningar</a> för att komma vidare</p><h3>Bredband</h3><p><font><span>Telia ansvarar för nätinfrastrukturen, men det finns möjlighet att välja olika tjänsteleverantörer för fiberanslutningen.</span></font></p><h3><strong>Juridiska personer</strong></h3><p>Juridiska personer kan godkännas som medlemmar om samtliga styrelseledamöter ställer sig bakom beslutet. Beslut kan förenas med villkor.</p><h3><strong>Kontaktperson</strong></h3><p>Brf Bullerbyns styrelse <a href=\"mailto:regissorenbrf@gmail.com\">brfbullerbyn@gmail.com</a></p><h3><strong>Vid lägenhetsförsäljningar och andrahandsuthyrningar</strong></h3><p>Kontakta styrelsen för mer information skriftligen och i god tid. </p></div>",
+    "text": "Allmän information Ett modernt bostadsområde bestående av totalt 17 rad och parhus med gemensam grönyta samt sopsorteringshus. Gatuadresser Näckrosgatan 23363 Bara Liljegatan 23363 Bara Fastighetsbeteckning Skammarp 4:144 Avgiftshöjningar Årsavgifterna ses årligen över i samband med budget och ränteförhandling. Vad ingår i avgiften I månadsavgiften ingår bostadsrättstillägg* och sophämtning. *Läs mer HÄR Vattenavläsning Faktisk vattenförbrukning enligt individuell mätare debiteras kvartalsvis på månadsavin. Fasta vattenavgifter samt avläsningsavgift debiteras månadsvis. Underhållsplan Inga större underhåll är planerade de närmaste åren. Besiktningar 5 -årsbesiktning planeras genomföras under 2025. Årsredovisningar Klicka på Årsredovisningar för att komma vidare Bredband Telia ansvarar för nätinfrastrukturen, men det finns möjlighet att välja olika tjänsteleverantörer för fiberanslutningen. Juridiska personer Juridiska personer kan godkännas som medlemmar om samtliga styrelseledamöter ställer sig bakom beslutet. Beslut kan förenas med villkor. Kontaktperson Brf Bullerbyns styrelse brfbullerbyn@gmail.com Vid lägenhetsförsäljningar och andrahandsuthyrningar Kontakta styrelsen för mer information skriftligen och i god tid.",
+    "documents": [],
+    "images": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/om-foreningen/maklarinformation"
+  },
+  {
+    "path": "/om-foreningen/stadgar",
+    "title": "Stadgar",
+    "html": "<div><p>Nedan finner ni Brf Bullerbyns stadgar. Det är väldigt bra om vi samtliga är bekanta med dessa så att vi på ett simpelt sätt förstår vilka rättigheter vi har men även skyldigheter. </p></div>",
+    "text": "Nedan finner ni Brf Bullerbyns stadgar. Det är väldigt bra om vi samtliga är bekanta med dessa så att vi på ett simpelt sätt förstår vilka rättigheter vi har men även skyldigheter.",
+    "documents": [
+      {
+        "title": "Stadgar - Brf Bullerbyn",
+        "url": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/696b46792f9858c8e452d08b57721c52/7696363394_Stadgar_2018-05-24_1.pdf",
+        "source": "https://bullerbyn1.bostadsratterna.se/system/files/bullerbyn1_bostadsratterna_se/696b46792f9858c8e452d08b57721c52/7696363394_Stadgar_2018-05-24_1.pdf",
+        "type": "PDF"
+      }
+    ],
+    "images": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/om-foreningen/stadgar"
+  },
+  {
+    "path": "/om-foreningen/styrelsen",
+    "title": "Styrelsen",
+    "html": "<div><p><strong>Ledamöter:  </strong><br/>Emma Thörnblom - Ordinarie ledamot<br/>Filippa Jakobsson - Ordförande <br/>Gustav Walldén - Ordinarie ledamot </p><p><strong>Suppleanter:</strong><br/>Carlos Vega<br/>Mikaela Lövberg<br/>Oliver Linde<br/><br/><strong>Valberedning:</strong><br/>Anette Ekholm<br/>Angélica Persson</p><p><span><strong>Är du nyfiken på att vara med i styrelsen?  </strong></span><br/><span>Skicka gärna en förfrågan till <a href=\"mailto:brfbullerbyn@gmail.com\">brfbullerbyn@gmail.com</a> alternativt använd kontaktformuläret i navigationsfältet ovan. Vi välkomnar gärna nya deltagare!</span></p><p><span><strong>Vad innebär det att vara med i styrelsen?</strong></span><br/><span>Styrelsen samlas till möte olika ofta beroende på tid på året, ett möte tar cirka 1-2 timmar. Under hösten är det fokus på budgetarbete inför kommande år, under våren sker bokslut och förberedelser inför Årsstämman. Löpande avhandlas medlemsfrågor, omförhandling av avtal, underhåll, garantiärenden mm. På varje möte upprättas ett protokoll och uppgifter fördelas till styrelsemedlemmar enligt kompetens och intresse. Det kan vara uppgifter som behöver utföras till ett speciellt slutdatum (tex säga upp ett avtal) samt löpande uppgifter (tex attestera fakturor).</span></p><p><span><strong>Behöver jag förkunskaper?</strong></span><br/><span>Ingen utbildning krävs för att bli medlem i styrelsen. Kunskap och rådgivning inhämtas från organisationen Bostadsrätterna (service- och intresseorganisation för Sveriges bostadsrättsföreningar) samt från SBC (ekonomisk förvaltare). Vi kommer långt med engagemang, glädje och nyfikenhet att lära.</span></p><p><span><strong>Vad händer om ingen ställer upp på styrelsearbetet?</strong></span><br/><span>I små bostadsrättsföreningar är det ibland svårt att få ihop en styrelse. Den yttersta konsekvensen av att inte ha en styrelse eller ordförande är att det uppstår likvidationsplikt för föreningen. Enligt lagen om ekonomiska föreningar måste det minsta antalet ledamöter i styrelsen vara tre, en måste vara ordförande. Ifall det inte går att fylla ledamotsplatserna strider det mot stadgarna, och föreningen är då skyldig att ansöka hos tingsrätten om att föreningen försätts i likvidation.</span></p><p><span><strong>Mer information om styrelsearbetets olika roller hittar du här: </strong></span><br/><a href=\"https://www.bostadsratterna.se/allt-om-bostadsratt/faktablad/styrelsens-funktioner\"><em><span><u>https://www.bostadsratterna.se/allt-om-bostadsratt/faktablad/styrelsens-...</u></span></em></a></p></div>",
+    "text": "Ledamöter: Emma Thörnblom - Ordinarie ledamot Filippa Jakobsson - Ordförande Gustav Walldén - Ordinarie ledamot Suppleanter: Carlos Vega Mikaela Lövberg Oliver Linde Valberedning: Anette Ekholm Angélica Persson Är du nyfiken på att vara med i styrelsen? Skicka gärna en förfrågan till brfbullerbyn@gmail.com alternativt använd kontaktformuläret i navigationsfältet ovan. Vi välkomnar gärna nya deltagare! Vad innebär det att vara med i styrelsen? Styrelsen samlas till möte olika ofta beroende på tid på året, ett möte tar cirka 1-2 timmar. Under hösten är det fokus på budgetarbete inför kommande år, under våren sker bokslut och förberedelser inför Årsstämman. Löpande avhandlas medlemsfrågor, omförhandling av avtal, underhåll, garantiärenden mm. På varje möte upprättas ett protokoll och uppgifter fördelas till styrelsemedlemmar enligt kompetens och intresse. Det kan vara uppgifter som behöver utföras till ett speciellt slutdatum (tex säga upp ett avtal) samt löpande uppgifter (tex attestera fakturor). Behöver jag förkunskaper? Ingen utbildning krävs för att bli medlem i styrelsen. Kunskap och rådgivning inhämtas från organisationen Bostadsrätterna (service- och intresseorganisation för Sveriges bostadsrättsföreningar) samt från SBC (ekonomisk förvaltare). Vi kommer långt med engagemang, glädje och nyfikenhet att lära. Vad händer om ingen ställer upp på styrelsearbetet? I små bostadsrättsföreningar är det ibland svårt att få ihop en styrelse. Den yttersta konsekvensen av att inte ha en styrelse eller ordförande är att det uppstår likvidationsplikt för föreningen. Enligt lagen om ekonomiska föreningar måste det minsta antalet ledamöter i styrelsen vara tre, en måste vara ordförande. Ifall det inte går att fylla ledamotsplatserna strider det mot stadgarna, och föreningen är då skyldig att ansöka hos tingsrätten om att föreningen försätts i likvidation. Mer information om styrelsearbetets olika roller hittar du här: https://www.bostadsratterna.se/allt-om-bostadsratt/faktablad/styrelsens-...",
+    "documents": [],
+    "images": [],
+    "source": "https://bullerbyn1.bostadsratterna.se/om-foreningen/styrelsen"
+  }
+]
